@@ -134,7 +134,7 @@
   padding: 48px 20px 40px;
   text-align: center;
 }
-.ab-app-header__icon { width: 72px; height: 72px; border-radius: var(--radius-md); display: block; margin: 0 auto 12px; }
+.ab-app-header__icon { width: 72px; height: 72px; border-radius: var(--radius-md); display: block; margin: 0 auto 12px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18); }
 .ab-app-header h1 {
   margin: 0; font-family: var(--font-rounded);
   font-size: 38px; line-height: 42px; font-weight: 800;
