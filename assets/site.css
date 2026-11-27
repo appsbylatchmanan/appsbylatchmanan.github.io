@@ -341,3 +341,8 @@
 .ab-hero > *, .ab-feature > * { min-width: 0; }
 @media (max-width: 480px) { .ab-phone { width: min(150px, 40vw); } .ab-watch { width: min(140px, 38vw); } }
 @media (max-width: 400px) { .ab-sitebar__contact { display: none; } }
+.ab-hero__art { width: 256px; height: 256px; border-radius: 56px; box-shadow: 0 20px 44px rgba(0, 0, 0, 0.22); }
+span.ab-btn { cursor: default; }
+.ab-section .ab-card h3 { margin-top: 0; }
+@media (max-width: 860px) { .ab-hero__art { display: none; } }
+@media (min-width: 861px) { .ab-hero__icon--narrow { display: none; } }
