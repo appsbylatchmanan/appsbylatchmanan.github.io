@@ -347,3 +347,7 @@ span.ab-btn { cursor: default; }
 @media (max-width: 860px) { .ab-hero__art { display: none; } }
 @media (min-width: 861px) { .ab-hero__icon--narrow { display: none; } }
 .ab-hub-hero--narrow { max-width: var(--content-width); }
+.ab-footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 13px; line-height: 18px; }
+.ab-page .ab-footer__links a { color: var(--ink-muted); }
+.ab-main .ab-cards { margin: 0 0 16px; }
+.ab-main > .ab-checks { margin: 0 0 16px; }
