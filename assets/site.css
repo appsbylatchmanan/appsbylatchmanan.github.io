@@ -340,7 +340,6 @@
 .ab-sitebar { flex-wrap: wrap; row-gap: 4px; }
 .ab-hero > *, .ab-feature > * { min-width: 0; }
 @media (max-width: 480px) { .ab-phone { width: min(150px, 40vw); } .ab-watch { width: min(140px, 38vw); } }
-@media (max-width: 400px) { .ab-sitebar__contact { display: none; } }
 .ab-hero__art { width: 256px; height: 256px; border-radius: 56px; box-shadow: 0 20px 44px rgba(0, 0, 0, 0.22); }
 span.ab-btn { cursor: default; }
 .ab-section .ab-card h3 { margin-top: 0; }
@@ -363,3 +362,9 @@ span.ab-btn { cursor: default; }
 .ab-page a.ab-app-card--suggest:hover .ab-suggest__tile path { stroke: var(--card); }
 .ab-page a.ab-app-card--suggest:hover .ab-suggest__label { text-decoration: underline; }
 .ab-page a.ab-app-card--suggest:focus-visible { outline: 3px solid var(--app-text); outline-offset: 2px; border-radius: var(--radius-md); }
+
+/* Site bar on phones: links move to their own row under the logo */
+@media (max-width: 640px) {
+  .ab-sitebar nav { width: 100%; gap: 4px 16px; flex-wrap: wrap; }
+}
+@media (max-width: 360px) { .ab-sitebar nav { gap: 4px 12px; } .ab-page .ab-sitebar nav a { font-size: 14px; } }
