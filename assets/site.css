@@ -351,3 +351,8 @@ span.ab-btn { cursor: default; }
 .ab-page .ab-footer__links a { color: var(--ink-muted); }
 .ab-main .ab-cards { margin: 0 0 16px; }
 .ab-main > .ab-checks { margin: 0 0 16px; }
+
+/* ---- Suggest an app card (home page grid, always last) ---- */
+.ab-app-card__icon--add { display: flex; align-items: center; justify-content: center; background: var(--studio); }
+.ab-app-card__icon--add svg { width: 40px; height: 40px; }
+.ab-app-card__icon--add path { fill: none; stroke: var(--on-studio); stroke-width: 7; stroke-linecap: round; }
