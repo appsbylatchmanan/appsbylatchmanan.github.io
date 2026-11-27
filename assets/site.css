@@ -9,10 +9,17 @@
   --hairline: #ece7e1;
   --studio: #0f5c55;
   --on-studio: #ffffff;
+  --studio-accent: #ffc247;
+  --fixed-dark: #1d1d1f;
+  --fixed-light: #ffffff;
   --snapquest-primary: #ff5a5f;
   --snapquest-secondary: #ff9f1c;
   --snapquest-text: #c8323a;
   --snapquest-on: #1d1d1f;
+  --mylittlesteps-primary: #d9661a;
+  --mylittlesteps-secondary: #ff9a57;
+  --mylittlesteps-text: #9a3700;
+  --mylittlesteps-on: #1d1d1f;
   --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.06);
   color-scheme: light;
 }
@@ -26,10 +33,17 @@
   --hairline: #2c2a30;
   --studio: #4fc1b2;
   --on-studio: #141316;
+  --studio-accent: #ffc247;
+  --fixed-dark: #1d1d1f;
+  --fixed-light: #ffffff;
   --snapquest-primary: #ff5a5f;
   --snapquest-secondary: #ff9f1c;
   --snapquest-text: #ff7a7e;
   --snapquest-on: #1d1d1f;
+  --mylittlesteps-primary: #d9661a;
+  --mylittlesteps-secondary: #ff9a57;
+  --mylittlesteps-text: #ff9a57;
+  --mylittlesteps-on: #1d1d1f;
   --shadow-card: 0 0 0 1px rgba(255, 255, 255, 0.06);
   color-scheme: dark;
 }
@@ -68,6 +82,12 @@
   --app-secondary: var(--snapquest-secondary);
   --app-text: var(--snapquest-text);
   --app-on: var(--snapquest-on);
+}
+[data-app="mylittlesteps"] {
+  --app-primary: var(--mylittlesteps-primary);
+  --app-secondary: var(--mylittlesteps-secondary);
+  --app-text: var(--mylittlesteps-text);
+  --app-on: var(--mylittlesteps-on);
 }
 /* New app: add 4 tokens (<app>-primary, -secondary, -text, -on) and one block like the one above. */
 
@@ -226,3 +246,98 @@
 
 /* ---- Helpers ---- */
 .ab-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- Shared bar on an app site that keeps its own stylesheet ----
+   Wrap the SiteBar in <div class="ab-page ab-bar-only"> so its styles apply without restyling the rest of the page. */
+.ab-bar-only { background: transparent; }
+
+/* ---- Logo in the site bar ---- */
+.ab-page .ab-sitebar__home { display: inline-flex; align-items: center; gap: 10px; }
+.ab-logo { width: 28px; height: 28px; flex: none; display: block; }
+
+/* ---- App home page: hero header (AppHeader with ab-app-header--hero) ---- */
+.ab-app-header--hero { text-align: left; padding: 56px 20px; }
+.ab-hero { max-width: var(--hub-width); margin: 0 auto; display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+.ab-hero__icon { width: 96px; height: 96px; border-radius: 22px; display: block; margin-bottom: 20px; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18); }
+.ab-app-header--hero h1 { font-size: 48px; line-height: 52px; letter-spacing: -0.5px; }
+.ab-app-header--hero .ab-hero__lead { margin: 16px 0 0; font-size: 20px; line-height: 30px; font-weight: 500; max-width: 560px; }
+.ab-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 12px; }
+.ab-app-header--hero .ab-hero__note { margin: 0; font-size: 15px; line-height: 22px; font-weight: 500; }
+.ab-hero__media { display: flex; justify-content: center; align-items: flex-start; gap: 18px; }
+.ab-hero__media .ab-phone:nth-child(2) { margin-top: 56px; }
+.ab-btn--store { background: var(--fixed-dark); color: var(--fixed-light); }
+.ab-page a.ab-btn--store { color: var(--fixed-light); }
+.ab-btn--store svg { width: 20px; height: 20px; }
+.ab-btn--light { background: var(--card); color: var(--ink); }
+.ab-page a.ab-btn--light { color: var(--ink); }
+
+/* ---- Pills (short highlights) ---- */
+.ab-pills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 16px 0 0; }
+.ab-pills li { background: var(--card); color: var(--ink); border-radius: var(--radius-pill); padding: 4px 14px; font-size: 15px; line-height: 22px; font-weight: 600; }
+
+/* ---- Device frames for screenshots ---- */
+.ab-phone { background: var(--fixed-dark); padding: 8px; border-radius: 38px; width: 240px; flex: 0 0 auto; box-shadow: 0 20px 44px rgba(0, 0, 0, 0.22); }
+.ab-phone img { display: block; width: 100%; height: auto; border-radius: 31px; }
+.ab-watch { background: var(--fixed-dark); padding: 14px; border-radius: 48px; width: 190px; flex: 0 0 auto; box-shadow: 0 18px 38px rgba(0, 0, 0, 0.22); }
+.ab-watch img { display: block; width: 100%; height: auto; border-radius: 34px; }
+
+/* ---- Wide sections (app home pages) ---- */
+.ab-section { max-width: var(--hub-width); margin: 0 auto; padding: 48px 20px; }
+.ab-section > h2, .ab-section-title { font-family: var(--font-rounded); font-size: 30px; line-height: 36px; font-weight: 800; margin: 0 0 16px; }
+.ab-cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.ab-cards .ab-card { margin: 0; }
+
+/* ---- Feature rows ---- */
+.ab-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 48px 0; border-top: 1px solid var(--hairline); }
+.ab-feature:first-child { border-top: 0; }
+.ab-feature:nth-child(even) .ab-feature__media { order: -1; }
+.ab-feature__media { display: flex; justify-content: center; align-items: center; gap: 18px; }
+.ab-feature h2 { font-family: var(--font-rounded); font-size: 30px; line-height: 36px; font-weight: 800; margin: 0 0 12px; }
+.ab-feature p { margin: 0 0 12px; }
+.ab-tag { display: inline-block; margin-bottom: 8px; font-size: 13px; line-height: 18px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--app-text); }
+.ab-new { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: var(--radius-pill); background: var(--app-primary); color: var(--app-on); letter-spacing: 0.05em; }
+.ab-checks { list-style: none; padding: 0; margin: 0; }
+.ab-checks li { position: relative; padding-left: 28px; margin: 8px 0; }
+.ab-checks li::before { content: "✓"; position: absolute; left: 4px; top: 0; color: var(--app-text); font-weight: 800; }
+.ab-icon-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.ab-icon-row img { width: 58px; height: 58px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); }
+
+/* ---- Pro / upgrade box ---- */
+.ab-pro { max-width: 820px; margin: 0 auto; }
+.ab-pro .ab-card { padding: 32px; }
+.ab-pro h2 { font-family: var(--font-rounded); font-size: 30px; line-height: 36px; font-weight: 800; margin: 0 0 12px; }
+.ab-checks--two { columns: 2; column-gap: 32px; }
+.ab-checks--two li { break-inside: avoid; }
+
+/* ---- Reading pages extras ---- */
+.ab-lead { font-size: 20px; line-height: 30px; color: var(--ink-muted); margin: 0 0 8px; }
+.ab-main > p, .ab-main > ul { margin: 0 0 16px; }
+.ab-main details { background: var(--card); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: 0 20px; margin: 12px 0; }
+.ab-main summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-family: var(--font-rounded); font-size: 18px; line-height: 24px; font-weight: 700; }
+.ab-main details[open] summary { border-bottom: 1px solid var(--hairline); margin-bottom: 12px; }
+.ab-main details p { margin: 0 0 16px; }
+.ab-form-frame { display: block; width: 100%; min-height: 1150px; border: 0; border-radius: var(--radius-md); background: var(--fixed-light); }
+
+@media (max-width: 860px) {
+  .ab-hero, .ab-feature { grid-template-columns: 1fr; }
+  .ab-feature:nth-child(even) .ab-feature__media { order: 0; }
+  .ab-app-header--hero { padding-top: 40px; }
+  .ab-app-header--hero h1 { font-size: 38px; line-height: 42px; }
+  .ab-phone { width: 200px; }
+}
+@media (max-width: 480px) {
+  .ab-phone { width: 150px; padding: 6px; border-radius: 28px; }
+  .ab-phone img { border-radius: 23px; }
+  .ab-watch { width: 140px; }
+  .ab-checks--two { columns: 1; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.ab-hub-hero__logo { display: block; width: 72px; height: 72px; margin-bottom: 20px; }
+.ab-app-card__links { flex-direction: column; align-items: flex-start; }
+.ab-app-card__more { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.ab-sitebar__home, .ab-sitebar nav a { white-space: nowrap; }
+@media (max-width: 400px) { .ab-sitebar { padding: 12px 16px; } .ab-sitebar nav { gap: 12px; } .ab-page .ab-sitebar__home { font-size: 16px; } }
+.ab-sitebar { flex-wrap: wrap; row-gap: 4px; }
+.ab-hero > *, .ab-feature > * { min-width: 0; }
+@media (max-width: 480px) { .ab-phone { width: min(150px, 40vw); } .ab-watch { width: min(140px, 38vw); } }
+@media (max-width: 400px) { .ab-sitebar__contact { display: none; } }

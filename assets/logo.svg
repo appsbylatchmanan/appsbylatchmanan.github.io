@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Apps by Latchmanan">
+  <rect width="64" height="64" rx="15" fill="#0f5c55"/>
+  <path d="M21 18 V45 H40" fill="none" stroke="#fffaf5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43" cy="21" r="7" fill="#ffc247"/>
+</svg>

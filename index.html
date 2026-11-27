@@ -1,26 +1,57 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en-AU" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apps by Latchmanan</title>
-<meta name="description" content="Fun iPhone apps for friends and families by Ragoo Latchmanan.">
+<meta name="description" content="Simple, friendly apps for iPhone and Apple Watch by Ragoo Latchmanan: My Little Steps and SnapQuest.">
+<link rel="canonical" href="https://appsbylatchmanan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apps by Latchmanan">
+<meta property="og:description" content="Simple, friendly apps for iPhone and Apple Watch by Ragoo Latchmanan: My Little Steps and SnapQuest.">
+<meta property="og:url" content="https://appsbylatchmanan.github.io/">
+<meta property="og:image" content="https://appsbylatchmanan.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fffaf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141316" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head>
 <body class="ab-page">
 <a class="ab-skip" href="#main">Skip to content</a>
 <div class="ab-sitebar">
-  <a class="ab-sitebar__home" href="/">Apps by Latchmanan</a>
-  <nav aria-label="Site"><a href="/#apps">All apps</a><a href="mailto:ray@latchmanan.com">Contact</a></nav>
+  <a class="ab-sitebar__home" href="/"><img class="ab-logo" src="/assets/logo.svg" alt="" width="28" height="28">Apps by Latchmanan</a>
+  <nav aria-label="Site"><a href="/#apps">All apps</a><a class="ab-sitebar__contact" href="mailto:ray@latchmanan.com">Contact</a></nav>
 </div>
 <main id="main">
 <section class="ab-hub-hero">
+  <img class="ab-hub-hero__logo" src="/assets/logo.svg" alt="" width="72" height="72">
   <h1>Apps by Latchmanan</h1>
-  <p>Fun iPhone apps for friends and families. Every app has its own support page, privacy policy and rules here.</p>
+  <p>Simple, friendly apps for iPhone and Apple Watch. Every app has its own support page and privacy policy here.</p>
 </section>
 <h2 class="ab-visually-hidden" id="apps-title">Apps</h2>
 <div class="ab-app-grid" id="apps" aria-labelledby="apps-title">
+  <article class="ab-app-card" data-app="mylittlesteps">
+    <div class="ab-app-card__top">
+      <img class="ab-app-card__icon" src="/mylittlesteps/assets/img/icon-256.png" alt="" width="64" height="64">
+      <div>
+        <h3>My Little Steps</h3>
+        <p class="ab-app-card__tagline">Pedometer for iPhone and Apple Watch</p>
+      </div>
+    </div>
+    <p class="ab-app-card__text">A simple, friendly step counter. Reach your daily goal, keep your streak and see how far you’ve walked. No account, no ads, nothing collected.</p>
+    <div class="ab-app-card__links">
+      <a class="ab-btn" href="https://apps.apple.com/app/id6837605922">Get My Little Steps</a>
+      <span class="ab-app-card__more">
+        <a href="/mylittlesteps/">Website</a>
+        <a href="/mylittlesteps/support/">Support</a>
+        <a href="/mylittlesteps/privacy/">Privacy</a>
+      </span>
+    </div>
+  </article>
   <article class="ab-app-card" data-app="snapquest">
     <div class="ab-app-card__top">
       <div class="ab-app-card__icon" role="img" aria-label="SnapQuest icon"></div>
@@ -33,8 +64,10 @@
     <p class="ab-muted">Coming soon to the App Store</p>
     <div class="ab-app-card__links">
       <a class="ab-btn" href="/snapquest/">About SnapQuest</a>
-      <a href="/snapquest/">Support</a>
-      <a href="/snapquest/privacy.html">Privacy</a>
+      <span class="ab-app-card__more">
+        <a href="/snapquest/">Support</a>
+        <a href="/snapquest/privacy.html">Privacy</a>
+      </span>
     </div>
   </article>
 </div>
@@ -42,6 +75,7 @@
 <footer class="ab-footer">
   <ul class="ab-footer__apps" aria-label="All apps">
     <li><a href="/">All apps</a></li>
+    <li><a href="/mylittlesteps/">My Little Steps</a></li>
     <li><a href="/snapquest/">SnapQuest</a></li>
   </ul>
   <p>© 2026 Ragoo Latchmanan · <a href="mailto:ray@latchmanan.com">ray@latchmanan.com</a></p>
