@@ -1,0 +1,228 @@
+/* Apps by Latchmanan — shared site styles. Generated from the design system tokens.json + components/bundle.css. Edit those, then regenerate. */
+
+:root, [data-theme="light"] {
+  --paper: #fffaf5;
+  --card: #ffffff;
+  --ink: #1d1d1f;
+  --ink-muted: #5f5f66;
+  --line: #8c8a93;
+  --hairline: #ece7e1;
+  --studio: #0f5c55;
+  --on-studio: #ffffff;
+  --snapquest-primary: #ff5a5f;
+  --snapquest-secondary: #ff9f1c;
+  --snapquest-text: #c8323a;
+  --snapquest-on: #1d1d1f;
+  --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.06);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --paper: #141316;
+  --card: #1f1d22;
+  --ink: #f4f1ec;
+  --ink-muted: #a8a5ad;
+  --line: #6c6973;
+  --hairline: #2c2a30;
+  --studio: #4fc1b2;
+  --on-studio: #141316;
+  --snapquest-primary: #ff5a5f;
+  --snapquest-secondary: #ff9f1c;
+  --snapquest-text: #ff7a7e;
+  --snapquest-on: #1d1d1f;
+  --shadow-card: 0 0 0 1px rgba(255, 255, 255, 0.06);
+  color-scheme: dark;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+  --content-width: 760px;
+  --hub-width: 1040px;
+  --font-rounded: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Apps by Latchmanan — web components. Load after tokens.css. Plain HTML + CSS, no JavaScript needed. */
+
+/* ---- App colours ----
+   Put data-app="<app>" on <body>. Everything below reads --app-*.
+   With no data-app (the home page) the studio colour is used. */
+:root, [data-app] {
+  --app-primary: var(--studio);
+  --app-secondary: var(--studio);
+  --app-text: var(--studio);
+  --app-on: var(--on-studio);
+}
+[data-app="snapquest"] {
+  --app-primary: var(--snapquest-primary);
+  --app-secondary: var(--snapquest-secondary);
+  --app-text: var(--snapquest-text);
+  --app-on: var(--snapquest-on);
+}
+/* New app: add 4 tokens (<app>-primary, -secondary, -text, -on) and one block like the one above. */
+
+/* ---- Page base ---- */
+.ab-page {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+.ab-page *, .ab-page *::before, .ab-page *::after { box-sizing: border-box; }
+.ab-page a { color: var(--app-text); }
+.ab-page a:focus-visible, .ab-btn:focus-visible {
+  outline: 3px solid var(--app-text);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+.ab-skip { position: absolute; left: -9999px; }
+.ab-skip:focus { left: 16px; top: 8px; background: var(--card); padding: 8px 12px; z-index: 10; }
+
+/* ---- Site bar: the same on every page of every app ---- */
+.ab-sitebar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 12px 20px;
+  background: var(--card);
+  border-bottom: 1px solid var(--hairline);
+  font-size: 15px; line-height: 22px;
+}
+.ab-page .ab-sitebar__home {
+  font-family: var(--font-rounded); font-weight: 800; font-size: 17px;
+  color: var(--ink); text-decoration: none;
+}
+.ab-sitebar nav { display: flex; gap: 16px; }
+.ab-page .ab-sitebar nav a { color: var(--ink-muted); font-weight: 600; text-decoration: none; }
+.ab-page .ab-sitebar nav a:hover { color: var(--ink); text-decoration: underline; }
+
+/* ---- App header ---- */
+.ab-app-header {
+  background: linear-gradient(135deg, var(--app-primary), var(--app-secondary));
+  color: var(--app-on);
+  padding: 48px 20px 40px;
+  text-align: center;
+}
+.ab-app-header__icon { width: 72px; height: 72px; border-radius: var(--radius-md); display: block; margin: 0 auto 12px; }
+.ab-app-header h1 {
+  margin: 0; font-family: var(--font-rounded);
+  font-size: 38px; line-height: 42px; font-weight: 800;
+}
+.ab-app-header p { margin: 8px 0 0; font-size: 17px; font-weight: 600; }
+
+/* ---- App nav: Support / Privacy / Rules ---- */
+.ab-app-nav {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 4px;
+  padding: 8px 20px;
+  background: var(--card);
+  border-bottom: 1px solid var(--hairline);
+}
+.ab-page .ab-app-nav a {
+  padding: 8px 12px; border-radius: var(--radius-pill);
+  font-size: 15px; line-height: 20px; font-weight: 700;
+  color: var(--app-text); text-decoration: none;
+}
+.ab-page .ab-app-nav a:hover { text-decoration: underline; }
+.ab-page .ab-app-nav a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px;
+  text-decoration-color: var(--app-primary);
+}
+
+/* ---- Main column ---- */
+.ab-main { max-width: var(--content-width); margin: 0 auto; padding: 32px 20px 48px; }
+.ab-main h2 {
+  font-family: var(--font-rounded); font-size: 24px; line-height: 30px; font-weight: 700;
+  margin: 32px 0 12px;
+}
+.ab-main h2:first-child { margin-top: 0; }
+.ab-muted { color: var(--ink-muted); font-size: 15px; line-height: 22px; }
+.ab-updated { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
+
+/* ---- Card ---- */
+.ab-card {
+  background: var(--card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 20px;
+  margin: 16px 0;
+}
+.ab-card h3 {
+  margin: 0 0 4px; font-family: var(--font-rounded);
+  font-size: 18px; line-height: 24px; font-weight: 700;
+}
+.ab-card p { margin: 0; }
+.ab-card p + p, .ab-card ul + p, .ab-card p + ul { margin-top: 8px; }
+.ab-card ul { margin: 0; padding-left: 20px; }
+.ab-card li + li { margin-top: 6px; }
+.ab-intro { margin: 0 0 8px; }
+
+/* ---- Button ---- */
+.ab-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 20px;
+  border: 2px solid transparent; border-radius: var(--radius-pill);
+  background: var(--app-primary); color: var(--app-on);
+  font-family: var(--font-text); font-size: 15px; line-height: 20px; font-weight: 700;
+  text-decoration: none; cursor: pointer;
+}
+.ab-page a.ab-btn { color: var(--app-on); }
+.ab-btn--secondary { background: transparent; border-color: var(--line); color: var(--app-text); }
+.ab-page a.ab-btn--secondary { color: var(--app-text); }
+.ab-btn:hover { filter: brightness(0.95); }
+
+/* ---- Home page hero ---- */
+.ab-hub-hero { max-width: var(--hub-width); margin: 0 auto; padding: 48px 20px 16px; }
+.ab-hub-hero h1 {
+  margin: 0; font-family: var(--font-rounded);
+  font-size: 38px; line-height: 42px; font-weight: 800; color: var(--ink);
+}
+.ab-hub-hero p { margin: 12px 0 0; max-width: 560px; color: var(--ink-muted); }
+
+/* ---- Home page app grid + app card ---- */
+.ab-app-grid {
+  max-width: var(--hub-width); margin: 0 auto; padding: 24px 20px 48px;
+  display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+.ab-app-card {
+  display: flex; flex-direction: column; gap: 12px;
+  background: var(--card); border-radius: var(--radius-md); box-shadow: var(--shadow-card);
+  padding: 20px;
+}
+.ab-app-card__top { display: flex; align-items: center; gap: 16px; }
+.ab-app-card__icon {
+  flex: none; width: 64px; height: 64px; border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--app-primary), var(--app-secondary));
+  object-fit: cover;
+}
+.ab-app-card h3 {
+  margin: 0; font-family: var(--font-rounded);
+  font-size: 18px; line-height: 24px; font-weight: 700; color: var(--ink);
+}
+.ab-app-card__tagline { margin: 0; color: var(--ink-muted); font-size: 15px; line-height: 22px; }
+.ab-app-card__text { margin: 0; }
+.ab-app-card__links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: auto; padding-top: 4px; font-size: 15px; font-weight: 600; }
+
+/* ---- Footer ---- */
+.ab-footer {
+  border-top: 1px solid var(--hairline);
+  padding: 32px 20px;
+  text-align: center; color: var(--ink-muted);
+  font-size: 13px; line-height: 18px;
+}
+.ab-footer__apps { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; margin: 0 0 12px; padding: 0; list-style: none; font-size: 15px; font-weight: 600; }
+.ab-footer p { margin: 4px 0 0; }
+
+/* ---- Helpers ---- */
+.ab-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
