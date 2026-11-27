@@ -352,7 +352,14 @@ span.ab-btn { cursor: default; }
 .ab-main .ab-cards { margin: 0 0 16px; }
 .ab-main > .ab-checks { margin: 0 0 16px; }
 
-/* ---- Suggest an app card (home page grid, always last) ---- */
-.ab-app-card__icon--add { display: flex; align-items: center; justify-content: center; background: var(--studio); }
-.ab-app-card__icon--add svg { width: 40px; height: 40px; }
-.ab-app-card__icon--add path { fill: none; stroke: var(--on-studio); stroke-width: 7; stroke-linecap: round; }
+/* ---- Suggest an app card (home page grid, always last): the whole card is one link ---- */
+.ab-page a.ab-app-card--suggest { padding: 12px; text-decoration: none; color: var(--app-text); }
+.ab-suggest { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; min-height: 240px; border: 1px solid var(--hairline); border-radius: 12px; }
+.ab-suggest__tile { display: flex; align-items: center; justify-content: center; width: 80px; height: 80px; border-radius: 20px; background: var(--hairline); }
+.ab-suggest__tile svg { width: 40px; height: 40px; }
+.ab-suggest__tile path { fill: none; stroke: var(--ink-muted); stroke-width: 6; stroke-linecap: round; }
+.ab-suggest__label { font-size: 17px; line-height: 22px; font-weight: 700; }
+.ab-page a.ab-app-card--suggest:hover .ab-suggest__tile { background: var(--line); }
+.ab-page a.ab-app-card--suggest:hover .ab-suggest__tile path { stroke: var(--card); }
+.ab-page a.ab-app-card--suggest:hover .ab-suggest__label { text-decoration: underline; }
+.ab-page a.ab-app-card--suggest:focus-visible { outline: 3px solid var(--app-text); outline-offset: 2px; border-radius: var(--radius-md); }
