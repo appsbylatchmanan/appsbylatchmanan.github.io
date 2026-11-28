@@ -4,7 +4,7 @@
   --primary: #00433d;
   --on-primary: #ffffff;
   --primary-container: #0f5c55;
-  --on-primary-container: #8fd2c9;
+  --on-primary-container: #ffffff;
   --secondary-container: #cde8e3;
   --on-secondary-container: #516965;
   --surface: #f8faf8;
@@ -23,7 +23,7 @@
   --snapquest-primary: #b52330;
   --snapquest-on-primary: #ffffff;
   --snapquest-primary-container: #ff5a5f;
-  --snapquest-on-primary-container: #61000e;
+  --snapquest-on-primary-container: #000000;
   --snapquest-secondary-container: #fd9391;
   --snapquest-on-secondary-container: #762a2b;
   --snapquest-surface: #fff8f7;
@@ -41,7 +41,7 @@
   --snapquest-inverse-primary: #ffb3b0;
   --mylittlesteps-primary: #9a4100;
   --mylittlesteps-on-primary: #ffffff;
-  --mylittlesteps-primary-container: #c05401;
+  --mylittlesteps-primary-container: #8a3a00;
   --mylittlesteps-on-primary-container: #fffbff;
   --mylittlesteps-secondary-container: #ffb690;
   --mylittlesteps-on-secondary-container: #7a4527;
@@ -71,7 +71,7 @@
   --primary: #90d3ca;
   --on-primary: #003732;
   --primary-container: #0f5c55;
-  --on-primary-container: #8fd2c9;
+  --on-primary-container: #ffffff;
   --secondary-container: #334b48;
   --on-secondary-container: #a0bab6;
   --surface: #111413;
@@ -90,7 +90,7 @@
   --snapquest-primary: #ffb3b0;
   --snapquest-on-primary: #680010;
   --snapquest-primary-container: #ff5a5f;
-  --snapquest-on-primary-container: #61000e;
+  --snapquest-on-primary-container: #000000;
   --snapquest-secondary-container: #7b2d2e;
   --snapquest-on-secondary-container: #ff9996;
   --snapquest-surface: #1d100f;
@@ -109,7 +109,7 @@
   --mylittlesteps-primary: #ffb690;
   --mylittlesteps-on-primary: #552100;
   --mylittlesteps-primary-container: #e56f24;
-  --mylittlesteps-on-primary-container: #3b1500;
+  --mylittlesteps-on-primary-container: #000000;
   --mylittlesteps-secondary-container: #6c3a1d;
   --mylittlesteps-on-secondary-container: #eba580;
   --mylittlesteps-surface: #1b110c;
