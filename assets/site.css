@@ -436,3 +436,9 @@ span.ab-btn:hover { box-shadow: none; } span.ab-btn:hover::after { opacity: 0; }
 .ab-page .ab-footer__links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: var(--corner-full); font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: 0.1px; color: var(--primary); text-decoration: none; }
 .ab-page .ab-footer__links a:hover { background: color-mix(in srgb, var(--primary) 8%, transparent); }
 .ab-footer p { margin: 0; }
+
+/* ---- Apple's official App Store badge (unchanged artwork, at least 40px tall) ---- */
+.ab-store-badge { display: inline-block; line-height: 0; border-radius: 8px; }
+.ab-store-badge img { display: block; height: 40px; width: auto; }
+.ab-page a.ab-store-badge:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.ab-app-card__links { flex-direction: row; flex-wrap: wrap; align-items: center; }
