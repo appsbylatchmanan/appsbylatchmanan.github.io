@@ -23,11 +23,12 @@
 </head>
 <body class="ab-page" data-app="mylittlesteps">
 <a class="ab-skip" href="#main">Skip to content</a>
-<div class="ab-sitebar">
+<header class="ab-sitebar">
   <a class="ab-sitebar__home" href="/"><img class="ab-logo" src="/assets/logo.svg" alt="" width="32" height="32">Apps by Latchmanan</a>
   <nav aria-label="Site"><a href="/#apps">All apps</a><a href="/about/">About</a><a href="/accessibility/">Accessibility</a><a href="/mylittlesteps/feedback/">Contact</a></nav>
-</div>
-<header class="ab-app-header ab-app-header--hero">
+</header>
+<main id="main">
+<div class="ab-app-header ab-app-header--hero">
   <div class="ab-hero">
     <div>
       <img class="ab-hero__icon" src="/mylittlesteps/assets/img/icon-256.png?v=2" width="96" height="96" alt="My Little Steps app icon">
@@ -47,7 +48,7 @@
       <div class="ab-phone"><picture><source srcset="/mylittlesteps/assets/img/insights.webp" type="image/webp"><img src="/mylittlesteps/assets/img/insights.jpg" width="600" height="1305" alt="The Insights screen with personal bests and goal success" loading="eager" decoding="async"></picture></div>
     </div>
   </div>
-</header>
+</div>
 <nav class="ab-app-nav" aria-label="My Little Steps">
   <a href="/mylittlesteps/" aria-current="page">Home</a>
   <a href="/mylittlesteps/support/">Support</a>
@@ -55,7 +56,7 @@
   <a href="/mylittlesteps/accessibility/">Accessibility</a>
   <a href="/mylittlesteps/feedback/">Feedback</a>
 </nav>
-<main id="main">
+<div>
 <section class="ab-section" id="features" aria-label="Features">
   <article class="ab-feature">
     <div>
@@ -147,16 +148,17 @@
     <p style="margin-top:24px"><a class="ab-btn ab-btn--store" href="https://apps.apple.com/app/id6837605922"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.65zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>Get My Little Steps</a></p>
   </div>
 </section>
+</div>
 </main>
 <footer class="ab-footer">
   <ul class="ab-footer__links" aria-label="About us">
     <li><a href="/about/">About</a></li>
-    <li><a href="/privacy/">Privacy</a></li>
+    <li><a href="/privacy/">Website privacy</a></li>
     <li><a href="/accessibility/">Accessibility</a></li>
     <li><a href="/disclaimer/">Disclaimer</a></li>
   </ul>
   <p>© <span class="ab-year">2026</span> Latchmanan · <a href="/mylittlesteps/feedback/">Send feedback</a></p>
 </footer>
-<script>document.querySelectorAll('.ab-year').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?'2026–'+y:'2026'})</script>
+<script>(function(){var n=document.querySelector('.ab-app-nav'),c=n&&n.querySelector('[aria-current]');if(n&&c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2})();document.querySelectorAll('.ab-year').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?'2026–'+y:'2026'})</script>
 </body>
 </html>
