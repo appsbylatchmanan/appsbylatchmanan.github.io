@@ -442,3 +442,35 @@ span.ab-btn:hover { box-shadow: none; } span.ab-btn:hover::after { opacity: 0; }
 .ab-store-badge img { display: block; height: 40px; width: auto; }
 .ab-page a.ab-store-badge:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 .ab-app-card__links { flex-direction: row; flex-wrap: wrap; align-items: center; }
+
+/* ---- Usability and accessibility review, 28 Nov 2026 ---- */
+/* Coming soon note in a hero (not a button) */
+.ab-app-header--hero .ab-hero__soon { display: inline-flex; align-items: center; gap: 8px; margin: 24px 0 0; font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: 0.1px; }
+.ab-app-header--hero .ab-hero__soon::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.ab-hero__soon + .ab-hero__actions { margin-top: 16px; }
+
+/* Footer contact link: easy to tap */
+.ab-page .ab-footer p a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 8px; border-radius: var(--corner-full); font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: 0.1px; color: var(--primary); text-decoration: none; }
+.ab-page .ab-footer p a:hover { background: color-mix(in srgb, var(--primary) 8%, transparent); }
+
+/* Tabs: one row you can swipe on phones (MD3 scrollable tabs) */
+@media (max-width: 600px) {
+  .ab-app-nav { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .ab-app-nav::-webkit-scrollbar { display: none; }
+  .ab-page .ab-app-nav a { flex: none; }
+}
+
+/* App header band: compact on phones so the content starts sooner */
+@media (max-width: 480px) {
+  .ab-app-header:not(.ab-app-header--hero) { padding: 20px 16px 20px; }
+  .ab-app-header:not(.ab-app-header--hero) h1 { font-size: 28px; line-height: 36px; }
+  .ab-app-header__icon { width: 56px; height: 56px; margin-bottom: 8px; border-radius: 14px; }
+}
+
+/* FAQ: Material expand arrow instead of the browser triangle */
+.ab-main summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.ab-main summary::-webkit-details-marker { display: none; }
+.ab-main summary::after { content: ""; flex: none; width: 8px; height: 8px; margin: 0 6px 4px 0; border-right: 2px solid var(--on-surface-variant); border-bottom: 2px solid var(--on-surface-variant); transform: rotate(45deg); }
+.ab-main details[open] > summary::after { margin: 4px 6px 0 0; transform: rotate(225deg); }
+@media (prefers-reduced-motion: no-preference) { .ab-main summary::after { transition: transform .2s; } }
+.ab-main summary:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: var(--corner-extra-small); }
