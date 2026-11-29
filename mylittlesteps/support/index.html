@@ -2,6 +2,8 @@
 <html lang="en-AU" data-app="mylittlesteps">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://docs.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Support – My Little Steps</title>
 <meta name="color-scheme" content="light dark">
@@ -20,7 +22,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="/mylittlesteps/assets/img/favicon-64.png?v=2">
 <link rel="apple-touch-icon" href="/mylittlesteps/assets/img/apple-touch-icon.png?v=2">
 <link rel="preload" href="/assets/fonts/RobotoFlex-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 </head>
 <body>
 <a class="ab-skip" href="#main">Skip to content</a>
@@ -77,10 +79,6 @@
 </footer>
 </div>
 </div>
-<script>
-document.querySelectorAll('.ab-year').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?'2026–'+y:'2026'});
-(function(){var b=document.querySelector('.ab-topbar');if(!b)return;var f=function(){b.classList.toggle('is-scrolled',scrollY>4)};addEventListener('scroll',f,{passive:true});f()})();
-(function(){var n=document.querySelector('.ab-tabs'),c=n&&n.querySelector('[aria-current]');if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2})();
-</script>
+<script src="/assets/site.js?v=1" defer></script>
 </body>
 </html>

@@ -6,7 +6,7 @@ Live at <https://appsbylatchmanan.github.io/>
 
 | Folder | Site | Pages |
 |---|---|---|
-| (root) | Apps by Latchmanan | Home (with About us), Website privacy, Accessibility, Disclaimer, Copyright, Feedback. /about/ forwards to /#about |
+| (root) | Apps by Latchmanan | Home (with About us), Website privacy, Accessibility, Disclaimer, Copyright, Feedback. |
 | `mylittlesteps/` | My Little Steps, a step counter for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
 | `snapquest/` | SnapQuest, team photo challenges and dares for iPhone | Home, Support, Privacy, Community rules, Feedback |
 | `annivodates/` | Annivo Dates, countdowns, anniversaries and days since for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
@@ -17,3 +17,22 @@ Live at <https://appsbylatchmanan.github.io/>
 - Fonts and icons are self-hosted: Roboto Flex (SIL Open Font License, `assets/fonts/RobotoFlex-OFL.txt`) and Material Symbols Rounded (Apache 2.0), inlined as SVG.
 - `assets/site.css` is the one stylesheet for every page. It is generated from ALDS. Change ALDS, then regenerate this file. Do not edit it by hand.
 - To add an app, add a folder for it here.
+
+## Security, privacy and battery
+
+- Every page carries a Content Security Policy (`<meta http-equiv="Content-Security-Policy">`): only this site's own scripts, styles, fonts and images load; the only allowed frame is the Google Form on the feedback pages. No inline scripts or `style=""` attributes are allowed.
+- `assets/site.js` is the only script: footer year, the app bar tint (an IntersectionObserver, so nothing runs while scrolling) and keeping the current app tab in view. No timers, no network requests, no cookies, no analytics.
+- Embedded Google Forms are sandboxed. Links that open a new window use `rel="noopener"`. Referrer policy: `strict-origin-when-cross-origin`.
+
+## Tests
+
+End-to-end tests (Playwright + axe-core) are in `tests/`. On a Mac:
+
+```
+cd tests
+npm install
+npx playwright install chromium
+npm test
+```
+
+They check every page on desktop (light and dark), tablet and phone: security rules, sitemap, links, navigation, app tabs, FAQs, feedback forms, skip link, keyboard focus, tap targets, Reduce Motion, 200% text, light/dark mode, page weight and axe (WCAG 2.2 AA) with 0 issues allowed. Run them before every publish.

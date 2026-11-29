@@ -2,6 +2,8 @@
 <html lang="en-AU" data-app="annivodates">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://docs.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Feedback – Annivo Dates</title>
 <meta name="description" content="Questions, bugs or ideas for Annivo Dates? Send us a message.">
@@ -19,7 +21,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="/annivodates/favicon-64.png?v=1">
 <link rel="apple-touch-icon" href="/annivodates/apple-touch-icon.png?v=1">
 <link rel="preload" href="/assets/fonts/RobotoFlex-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 </head>
 <body>
 <a class="ab-skip" href="#main">Skip to content</a>
@@ -53,7 +55,7 @@
 <p class="ab-lead">Need help, found a bug, or have an idea? We'd love to hear it. You don't need to give your name or email.</p>
 <p>Please say that your message is about <strong>Annivo Dates</strong>. Don't include your private dates or notes – we don't need them to help.</p>
 <p><a class="ab-btn ab-btn--secondary" href="https://docs.google.com/forms/d/e/1FAIpQLSesNMpWVQSbaXP0XzJnM_6f2FGisAvhgWcI8T07UKKzgsDj_g/viewform" target="_blank" rel="noopener">Open the form in a new window<span class="ab-visually-hidden"> (opens in a new window)</span><svg class="ab-icon" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h249q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5H180v600h600v-249q0-12.75 8.68-21.38 8.67-8.62 21.5-8.62 12.82 0 21.32 8.62 8.5 8.63 8.5 21.38v249q0 24-18 42t-42 18H180Zm600-617L403-360q-9 9-21 8.5t-21-9.5q-9-9-9-21t9-21l377-377H549q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h261q12.75 0 21.38 8.62Q840-822.75 840-810v261q0 12.75-8.68 21.37-8.67 8.63-21.5 8.63-12.82 0-21.32-8.63-8.5-8.62-8.5-21.37v-188Z"/></svg></a></p>
-<iframe class="ab-form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSesNMpWVQSbaXP0XzJnM_6f2FGisAvhgWcI8T07UKKzgsDj_g/viewform?embedded=true" title="Feedback form" loading="lazy"></iframe>
+<iframe class="ab-form-frame" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin-when-cross-origin" allow="" src="https://docs.google.com/forms/d/e/1FAIpQLSesNMpWVQSbaXP0XzJnM_6f2FGisAvhgWcI8T07UKKzgsDj_g/viewform?embedded=true" title="Feedback form" loading="lazy"></iframe>
 <p class="ab-muted">The form is run by Google Forms. See our <a href="/annivodates/privacy.html">privacy policy</a>.</p>
 </div>
 </main>
@@ -68,10 +70,6 @@
 </footer>
 </div>
 </div>
-<script>
-document.querySelectorAll('.ab-year').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?'2026–'+y:'2026'});
-(function(){var b=document.querySelector('.ab-topbar');if(!b)return;var f=function(){b.classList.toggle('is-scrolled',scrollY>4)};addEventListener('scroll',f,{passive:true});f()})();
-(function(){var n=document.querySelector('.ab-tabs'),c=n&&n.querySelector('[aria-current]');if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2})();
-</script>
+<script src="/assets/site.js?v=1" defer></script>
 </body>
 </html>

@@ -611,6 +611,7 @@ strong { font-weight: 600; }
   transition: background-color var(--md-spring-default-effects), box-shadow var(--md-spring-default-effects);
 }
 .ab-topbar.is-scrolled { background: var(--md-sys-color-surface-container); }
+.ab-scroll-mark { position: absolute; top: 0; left: 0; width: 1px; height: 5px; pointer-events: none; }
 .ab-topbar__home {
   display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px 0 8px;
   border-radius: var(--md-corner-full); color: var(--md-sys-color-on-surface); text-decoration: none;
@@ -938,4 +939,7 @@ details ul { padding-left: 40px !important; }
   .ab-nav__item[aria-current] .ab-nav__ind, .ab-tab[aria-current] span::after { outline: 2px solid CanvasText; }
   .ab-btn, .ab-card, .ab-app-card, details { border: 1px solid CanvasText; }
 }
+
+/* Utility: extra space above a row of actions. */
+.ab-space-top { margin-top: 24px; }
 
