@@ -6,7 +6,7 @@ Live at <https://appsbylatchmanan.github.io/>
 
 | Folder | Site | Pages |
 |---|---|---|
-| (root) | Apps by Latchmanan | Home, About, Website privacy, Accessibility, Disclaimer, Feedback |
+| (root) | Apps by Latchmanan | Home (with About us), Website privacy, Accessibility, Disclaimer, Copyright, Feedback. /about/ forwards to /#about |
 | `mylittlesteps/` | My Little Steps, a step counter for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
 | `snapquest/` | SnapQuest, team photo challenges and dares for iPhone | Home, Support, Privacy, Community rules, Feedback |
 | `annivodates/` | Annivo Dates, countdowns, anniversaries and days since for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
