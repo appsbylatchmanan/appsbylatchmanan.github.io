@@ -2,5 +2,8 @@
 
 Home page for Apps by Latchmanan, plus the shared stylesheet `assets/site.css` used by every app's pages.
 
-- Look and rules: the "Apps by Latchmanan" design system.
-- `assets/site.css` is generated from the design system. Change the design system, then regenerate this file. Do not edit it by hand.
+Live at <https://appsbylatchmanan.github.io/>
+
+- Pages: Home, About, Website privacy, Accessibility, Disclaimer and Feedback.
+- Look and rules: ALDS, the Apps by Latchmanan Design System (Material Design 3).
+- `assets/site.css` is generated from ALDS. Change ALDS, then regenerate this file. Do not edit it by hand.
