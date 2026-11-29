@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en-AU" data-theme="light">
+<html lang="en-AU" data-app="mylittlesteps">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Accessibility – My Little Steps</title>
-<meta name="theme-color" content="#eceeed" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1d2020" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fff8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b110c" media="(prefers-color-scheme: dark)">
 <meta name="description" content="How My Little Steps supports VoiceOver, Voice Control, larger text, Dark Mode, contrast and Reduce Motion on iPhone and Apple Watch.">
 <link rel="canonical" href="https://appsbylatchmanan.github.io/mylittlesteps/accessibility/">
 <meta name="apple-itunes-app" content="app-id=6837605922">
@@ -18,29 +19,39 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/mylittlesteps/assets/img/favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="64x64" href="/mylittlesteps/assets/img/favicon-64.png?v=2">
 <link rel="apple-touch-icon" href="/mylittlesteps/assets/img/apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="/assets/site.css">
-<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/RobotoFlex-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=3">
 </head>
-<body class="ab-page" data-app="mylittlesteps">
+<body>
 <a class="ab-skip" href="#main">Skip to content</a>
-<header class="ab-sitebar">
-  <a class="ab-sitebar__home" href="/"><img class="ab-logo" src="/assets/logo.svg" alt="" width="32" height="32">Apps by Latchmanan</a>
-  <nav aria-label="Site"><a href="/#apps">All apps</a><a href="/about/">About</a><a href="/accessibility/">Accessibility</a><a href="/mylittlesteps/feedback/">Contact</a></nav>
+<header class="ab-topbar">
+  <a class="ab-topbar__home" href="/"><img src="/assets/logo.svg" alt="" width="32" height="32">Apps by Latchmanan</a>
 </header>
-<main id="main">
-<div class="ab-app-header">
-  <img class="ab-app-header__icon" src="/mylittlesteps/assets/img/icon-256.png?v=2" alt="" width="72" height="72">
-  <h1>My Little Steps</h1>
-  <p>Accessibility</p>
-</div>
-<nav class="ab-app-nav" aria-label="My Little Steps">
-  <a href="/mylittlesteps/">Home</a>
-  <a href="/mylittlesteps/support/">Support</a>
-  <a href="/mylittlesteps/privacy/">Privacy</a>
-  <a href="/mylittlesteps/accessibility/" aria-current="page">Accessibility</a>
-  <a href="/mylittlesteps/feedback/">Feedback</a>
+<nav class="ab-nav" aria-label="Main">
+  <a class="ab-nav__brand" href="/"><img src="/assets/logo.svg" alt="" width="48" height="48"><span class="ab-nav__brand-text">Apps by Latchmanan</span></a>
+  <ul class="ab-nav__items">
+    <li><a class="ab-nav__item" href="/" aria-current="true"><span class="ab-nav__ind"><svg class="ab-icon ab-icon--line" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M179-179q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19ZM179-433q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19ZM179-687q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Z"/></svg><svg class="ab-icon ab-icon--fill" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M179-179q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19ZM179-433q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19ZM179-687q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Zm254 0q-19-19-19-47t19-47q19-19 47-19t47 19q19 19 19 47t-19 47q-19 19-47 19t-47-19Z"/></svg></span><span class="ab-nav__label">All apps</span></a></li>
+    <li><a class="ab-nav__item" href="/about/"><span class="ab-nav__ind"><svg class="ab-icon ab-icon--line" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M504.5-288.63q8.5-8.62 8.5-21.37v-180q0-12.75-8.68-21.38-8.67-8.62-21.5-8.62-12.82 0-21.32 8.62-8.5 8.63-8.5 21.38v180q0 12.75 8.68 21.37 8.67 8.63 21.5 8.63 12.82 0 21.32-8.63Zm-1-314.57q9.5-9.2 9.5-22.8 0-14.45-9.48-24.22-9.48-9.78-23.5-9.78t-23.52 9.78Q447-640.45 447-626q0 13.6 9.48 22.8 9.48 9.2 23.5 9.2t23.52-9.2ZM480.27-80q-82.74 0-155.5-31.5Q252-143 197.5-197.5t-86-127.34Q80-397.68 80-480.5t31.5-155.66Q143-709 197.5-763t127.34-85.5Q397.68-880 480.5-880t155.66 31.5Q709-817 763-763t85.5 127Q880-563 880-480.27q0 82.74-31.5 155.5Q817-252 763-197.68q-54 54.31-127 86Q563-80 480.27-80Zm.23-60Q622-140 721-239.5t99-241Q820-622 721.19-721T480-820q-141 0-240.5 98.81T140-480q0 141 99.5 240.5t241 99.5Zm-.5-340Z"/></svg><svg class="ab-icon ab-icon--fill" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M504.5-288.63q8.5-8.62 8.5-21.37v-180q0-12.75-8.68-21.38-8.67-8.62-21.5-8.62-12.82 0-21.32 8.62-8.5 8.63-8.5 21.38v180q0 12.75 8.68 21.37 8.67 8.63 21.5 8.63 12.82 0 21.32-8.63Zm-1-314.57q9.5-9.2 9.5-22.8 0-14.45-9.48-24.22-9.48-9.78-23.5-9.78t-23.52 9.78Q447-640.45 447-626q0 13.6 9.48 22.8 9.48 9.2 23.5 9.2t23.52-9.2ZM480.27-80q-82.74 0-155.5-31.5Q252-143 197.5-197.5t-86-127.34Q80-397.68 80-480.5t31.5-155.66Q143-709 197.5-763t127.34-85.5Q397.68-880 480.5-880t155.66 31.5Q709-817 763-763t85.5 127Q880-563 880-480.27q0 82.74-31.5 155.5Q817-252 763-197.68q-54 54.31-127 86Q563-80 480.27-80Z"/></svg></span><span class="ab-nav__label">About</span></a></li>
+    <li><a class="ab-nav__item" href="/accessibility/"><span class="ab-nav__ind"><svg class="ab-icon ab-icon--line" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M428.5-755.5Q407-777 407-807t21.5-51.5Q450-880 480-880t51.5 21.5Q553-837 553-807t-21.5 51.5Q510-734 480-734t-51.5-21.5ZM373-110v-503q-58-5-113.5-11.5T153-642q-14-3-21-14t-4-24q3-13 15-19t26-3q76 16 152 22.5t159 6.5q83 0 159-6.5T791-702q14-3 26 3t15 19q3 13-4 24t-21 14q-51 11-106.5 17.5T587-613v503q0 13-8.5 21.5T557-80q-13 0-21.5-8.5T527-110v-230h-94v230q0 13-8.5 21.5T403-80q-13 0-21.5-8.5T373-110Z"/></svg><svg class="ab-icon ab-icon--fill" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M428.5-755.5Q407-777 407-807t21.5-51.5Q450-880 480-880t51.5 21.5Q553-837 553-807t-21.5 51.5Q510-734 480-734t-51.5-21.5ZM373-110v-503q-58-5-113.5-11.5T153-642q-14-3-21-14t-4-24q3-13 15-19t26-3q76 16 152 22.5t159 6.5q83 0 159-6.5T791-702q14-3 26 3t15 19q3 13-4 24t-21 14q-51 11-106.5 17.5T587-613v503q0 13-8.5 21.5T557-80q-13 0-21.5-8.5T527-110v-230h-94v230q0 13-8.5 21.5T403-80q-13 0-21.5-8.5T373-110Z"/></svg></span><span class="ab-nav__label">Accessibility</span></a></li>
+    <li><a class="ab-nav__item" href="/mylittlesteps/feedback/"><span class="ab-nav__ind"><svg class="ab-icon ab-icon--line" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M240-240 131-131q-14 14-32.5 6.34Q80-132.31 80-152v-668q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H240Zm-26-60h606v-520H140v600l74-80Zm-74 0v-520 520Zm130-99h253q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-130h420q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-130h420q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Z"/></svg><svg class="ab-icon ab-icon--fill" viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M240-240 131-131q-14 14-32.5 6.34Q80-132.31 80-152v-668q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H240Zm30-159h253q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-130h420q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Zm0-130h420q12.75 0 21.38-8.68 8.62-8.67 8.62-21.5 0-12.82-8.62-21.32-8.63-8.5-21.38-8.5H270q-12.75 0-21.37 8.68-8.63 8.67-8.63 21.5 0 12.82 8.63 21.32 8.62 8.5 21.37 8.5Z"/></svg></span><span class="ab-nav__label">Contact</span></a></li>
+  </ul>
 </nav>
-<div class="ab-main">
+<div class="ab-frame">
+<div class="ab-body">
+<main id="main">
+<div class="ab-apphead">
+  <img src="/mylittlesteps/assets/img/icon-256.png?v=2" alt="" width="48" height="48">
+  <div><p class="ab-apphead__name">My Little Steps</p><p class="ab-apphead__sub">Pedometer for iPhone and Apple Watch</p></div>
+</div>
+<nav class="ab-tabs" aria-label="My Little Steps">
+  <a class="ab-tab ab-state" href="/mylittlesteps/"><span>Home</span></a>
+  <a class="ab-tab ab-state" href="/mylittlesteps/support/"><span>Support</span></a>
+  <a class="ab-tab ab-state" href="/mylittlesteps/privacy/"><span>Privacy</span></a>
+  <a class="ab-tab ab-state" href="/mylittlesteps/accessibility/" aria-current="page"><span>Accessibility</span></a>
+  <a class="ab-tab ab-state" href="/mylittlesteps/feedback/"><span>Feedback</span></a>
+</nav>
+<h1 class="ab-title">Accessibility</h1>
+<div class="ab-content">
 <p class="ab-lead">My Little Steps is designed to work with the accessibility features built into iPhone and Apple Watch. Colours are checked against the WCAG 2.2 AA contrast guidelines.</p>
 
   <h2>Seeing the screen</h2>
@@ -75,13 +86,19 @@
 </main>
 <footer class="ab-footer">
   <ul class="ab-footer__links" aria-label="About us">
-    <li><a href="/about/">About</a></li>
-    <li><a href="/privacy/">Website privacy</a></li>
-    <li><a href="/accessibility/">Accessibility</a></li>
-    <li><a href="/disclaimer/">Disclaimer</a></li>
+    <li><a class="ab-state" href="/about/">About</a></li>
+    <li><a class="ab-state" href="/privacy/">Website privacy</a></li>
+    <li><a class="ab-state" href="/accessibility/">Accessibility</a></li>
+    <li><a class="ab-state" href="/disclaimer/">Disclaimer</a></li>
   </ul>
-  <p>© <span class="ab-year">2026</span> Latchmanan · <a href="/mylittlesteps/feedback/">Send feedback</a></p>
+  <p><span>© <span class="ab-year">2026</span> Latchmanan ·</span> <a class="ab-state" href="/mylittlesteps/feedback/">Send feedback</a></p>
 </footer>
-<script>(function(){var n=document.querySelector('.ab-app-nav'),c=n&&n.querySelector('[aria-current]');if(n&&c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2})();document.querySelectorAll('.ab-year').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?'2026–'+y:'2026'})</script>
+</div>
+</div>
+<script>
+document.querySelectorAll('.ab-year').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?'2026–'+y:'2026'});
+(function(){var b=document.querySelector('.ab-topbar');if(!b)return;var f=function(){b.classList.toggle('is-scrolled',scrollY>4)};addEventListener('scroll',f,{passive:true});f()})();
+(function(){var n=document.querySelector('.ab-tabs'),c=n&&n.querySelector('[aria-current]');if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2})();
+</script>
 </body>
 </html>
