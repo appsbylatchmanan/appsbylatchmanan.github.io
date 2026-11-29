@@ -1,4 +1,9 @@
-:root, [data-app="studio"] {
+/* Apps by Latchmanan — site styles, generated from ALDS 2 (tokens.json + components/bundle.css). Edit those, then regenerate. */
+
+@font-face { font-family: "Roboto Flex"; font-style: normal; font-weight: 100 1000; font-display: swap; src: url("/assets/fonts/RobotoFlex-latin-wght.woff2") format("woff2"); }
+
+:root {
+  color-scheme: light dark;
   --md-sys-color-primary: #00433d;
   --md-sys-color-on-primary: #ffffff;
   --md-sys-color-primary-container: #0f5c55;
@@ -33,81 +38,83 @@
   --md-sys-color-surface-tint: #226961;
   --md-sys-color-scrim: #000000;
   --md-sys-color-shadow: #000000;
+  --snapquest-primary: #b52330;
+  --snapquest-on-primary: #ffffff;
+  --snapquest-primary-container: #ff5a5f;
+  --snapquest-on-primary-container: #61000e;
+  --snapquest-secondary: #994444;
+  --snapquest-on-secondary: #ffffff;
+  --snapquest-secondary-container: #fd9391;
+  --snapquest-on-secondary-container: #762a2b;
+  --snapquest-tertiary: #006c4c;
+  --snapquest-on-tertiary: #ffffff;
+  --snapquest-tertiary-container: #00a879;
+  --snapquest-on-tertiary-container: #003423;
+  --snapquest-error: #ba1a1a;
+  --snapquest-on-error: #ffffff;
+  --snapquest-error-container: #ffdad6;
+  --snapquest-on-error-container: #93000a;
+  --snapquest-surface: #fff8f7;
+  --snapquest-surface-dim: #efd4d2;
+  --snapquest-surface-bright: #fff8f7;
+  --snapquest-surface-container-lowest: #ffffff;
+  --snapquest-surface-container-low: #fff0ef;
+  --snapquest-surface-container: #ffe9e7;
+  --snapquest-surface-container-high: #fde2e0;
+  --snapquest-surface-container-highest: #f7dcdb;
+  --snapquest-on-surface: #261817;
+  --snapquest-on-surface-variant: #5a403f;
+  --snapquest-outline: #8e706f;
+  --snapquest-outline-variant: #e2bebc;
+  --snapquest-inverse-surface: #3d2c2c;
+  --snapquest-inverse-on-surface: #ffedeb;
+  --snapquest-inverse-primary: #ffb3b0;
+  --snapquest-surface-tint: #b52330;
+  --snapquest-scrim: #000000;
+  --snapquest-shadow: #000000;
+  --mylittlesteps-primary: #9a4100;
+  --mylittlesteps-on-primary: #ffffff;
+  --mylittlesteps-primary-container: #c05401;
+  --mylittlesteps-on-primary-container: #fffbff;
+  --mylittlesteps-secondary: #885032;
+  --mylittlesteps-on-secondary: #ffffff;
+  --mylittlesteps-secondary-container: #ffb690;
+  --mylittlesteps-on-secondary-container: #7a4527;
+  --mylittlesteps-tertiary: #006098;
+  --mylittlesteps-on-tertiary: #ffffff;
+  --mylittlesteps-tertiary-container: #007abf;
+  --mylittlesteps-on-tertiary-container: #fdfcff;
+  --mylittlesteps-error: #ba1a1a;
+  --mylittlesteps-on-error: #ffffff;
+  --mylittlesteps-error-container: #ffdad6;
+  --mylittlesteps-on-error-container: #93000a;
+  --mylittlesteps-surface: #fff8f6;
+  --mylittlesteps-surface-dim: #ebd6cc;
+  --mylittlesteps-surface-bright: #fff8f6;
+  --mylittlesteps-surface-container-lowest: #ffffff;
+  --mylittlesteps-surface-container-low: #fff1eb;
+  --mylittlesteps-surface-container: #ffeae0;
+  --mylittlesteps-surface-container-high: #fae4da;
+  --mylittlesteps-surface-container-highest: #f4ded5;
+  --mylittlesteps-on-surface: #241914;
+  --mylittlesteps-on-surface-variant: #574238;
+  --mylittlesteps-outline: #8b7266;
+  --mylittlesteps-outline-variant: #dec0b3;
+  --mylittlesteps-inverse-surface: #3a2e27;
+  --mylittlesteps-inverse-on-surface: #ffede6;
+  --mylittlesteps-inverse-primary: #ffb690;
+  --mylittlesteps-surface-tint: #9d4300;
+  --mylittlesteps-scrim: #000000;
+  --mylittlesteps-shadow: #000000;
+  --logo-teal: #0f5c55;
+  --studio-accent: #ffc247;
+  --md-elevation-1: 0 1px 2px 0 rgba(0,0,0,.3), 0 1px 3px 1px rgba(0,0,0,.15);
+  --md-elevation-2: 0 1px 2px 0 rgba(0,0,0,.3), 0 2px 6px 2px rgba(0,0,0,.15);
+  --md-elevation-3: 0 1px 3px 0 rgba(0,0,0,.3), 0 4px 8px 3px rgba(0,0,0,.15);
 }
-[data-app="snapquest"] {
-  --md-sys-color-primary: #b52330;
-  --md-sys-color-on-primary: #ffffff;
-  --md-sys-color-primary-container: #ff5a5f;
-  --md-sys-color-on-primary-container: #61000e;
-  --md-sys-color-secondary: #994444;
-  --md-sys-color-on-secondary: #ffffff;
-  --md-sys-color-secondary-container: #fd9391;
-  --md-sys-color-on-secondary-container: #762a2b;
-  --md-sys-color-tertiary: #006c4c;
-  --md-sys-color-on-tertiary: #ffffff;
-  --md-sys-color-tertiary-container: #00a879;
-  --md-sys-color-on-tertiary-container: #003423;
-  --md-sys-color-error: #ba1a1a;
-  --md-sys-color-on-error: #ffffff;
-  --md-sys-color-error-container: #ffdad6;
-  --md-sys-color-on-error-container: #93000a;
-  --md-sys-color-surface: #fff8f7;
-  --md-sys-color-surface-dim: #efd4d2;
-  --md-sys-color-surface-bright: #fff8f7;
-  --md-sys-color-surface-container-lowest: #ffffff;
-  --md-sys-color-surface-container-low: #fff0ef;
-  --md-sys-color-surface-container: #ffe9e7;
-  --md-sys-color-surface-container-high: #fde2e0;
-  --md-sys-color-surface-container-highest: #f7dcdb;
-  --md-sys-color-on-surface: #261817;
-  --md-sys-color-on-surface-variant: #5a403f;
-  --md-sys-color-outline: #8e706f;
-  --md-sys-color-outline-variant: #e2bebc;
-  --md-sys-color-inverse-surface: #3d2c2c;
-  --md-sys-color-inverse-on-surface: #ffedeb;
-  --md-sys-color-inverse-primary: #ffb3b0;
-  --md-sys-color-surface-tint: #b52330;
-  --md-sys-color-scrim: #000000;
-  --md-sys-color-shadow: #000000;
-}
-[data-app="mylittlesteps"] {
-  --md-sys-color-primary: #9a4100;
-  --md-sys-color-on-primary: #ffffff;
-  --md-sys-color-primary-container: #c05401;
-  --md-sys-color-on-primary-container: #fffbff;
-  --md-sys-color-secondary: #885032;
-  --md-sys-color-on-secondary: #ffffff;
-  --md-sys-color-secondary-container: #ffb690;
-  --md-sys-color-on-secondary-container: #7a4527;
-  --md-sys-color-tertiary: #006098;
-  --md-sys-color-on-tertiary: #ffffff;
-  --md-sys-color-tertiary-container: #007abf;
-  --md-sys-color-on-tertiary-container: #fdfcff;
-  --md-sys-color-error: #ba1a1a;
-  --md-sys-color-on-error: #ffffff;
-  --md-sys-color-error-container: #ffdad6;
-  --md-sys-color-on-error-container: #93000a;
-  --md-sys-color-surface: #fff8f6;
-  --md-sys-color-surface-dim: #ebd6cc;
-  --md-sys-color-surface-bright: #fff8f6;
-  --md-sys-color-surface-container-lowest: #ffffff;
-  --md-sys-color-surface-container-low: #fff1eb;
-  --md-sys-color-surface-container: #ffeae0;
-  --md-sys-color-surface-container-high: #fae4da;
-  --md-sys-color-surface-container-highest: #f4ded5;
-  --md-sys-color-on-surface: #241914;
-  --md-sys-color-on-surface-variant: #574238;
-  --md-sys-color-outline: #8b7266;
-  --md-sys-color-outline-variant: #dec0b3;
-  --md-sys-color-inverse-surface: #3a2e27;
-  --md-sys-color-inverse-on-surface: #ffede6;
-  --md-sys-color-inverse-primary: #ffb690;
-  --md-sys-color-surface-tint: #9d4300;
-  --md-sys-color-scrim: #000000;
-  --md-sys-color-shadow: #000000;
-}
+
 @media (prefers-color-scheme: dark) {
-  :root, [data-app="studio"] {
+  :root {
     --md-sys-color-primary: #90d3ca;
     --md-sys-color-on-primary: #003732;
     --md-sys-color-primary-container: #0f5c55;
@@ -142,80 +149,181 @@
     --md-sys-color-surface-tint: #90d3ca;
     --md-sys-color-scrim: #000000;
     --md-sys-color-shadow: #000000;
-  }
-  [data-app="snapquest"] {
-    --md-sys-color-primary: #ffb3b0;
-    --md-sys-color-on-primary: #680010;
-    --md-sys-color-primary-container: #ff5a5f;
-    --md-sys-color-on-primary-container: #61000e;
-    --md-sys-color-secondary: #ffb3b0;
-    --md-sys-color-on-secondary: #5d171a;
-    --md-sys-color-secondary-container: #7b2d2e;
-    --md-sys-color-on-secondary-container: #ff9996;
-    --md-sys-color-tertiary: #59ddaa;
-    --md-sys-color-on-tertiary: #003826;
-    --md-sys-color-tertiary-container: #00a879;
-    --md-sys-color-on-tertiary-container: #003423;
-    --md-sys-color-error: #ffb4ab;
-    --md-sys-color-on-error: #690005;
-    --md-sys-color-error-container: #93000a;
-    --md-sys-color-on-error-container: #ffdad6;
-    --md-sys-color-surface: #1d100f;
-    --md-sys-color-surface-dim: #1d100f;
-    --md-sys-color-surface-bright: #463534;
-    --md-sys-color-surface-container-lowest: #170b0a;
-    --md-sys-color-surface-container-low: #261817;
-    --md-sys-color-surface-container: #2b1c1b;
-    --md-sys-color-surface-container-high: #362625;
-    --md-sys-color-surface-container-highest: #413130;
-    --md-sys-color-on-surface: #f7dcdb;
-    --md-sys-color-on-surface-variant: #e2bebc;
-    --md-sys-color-outline: #a98988;
-    --md-sys-color-outline-variant: #5a403f;
-    --md-sys-color-inverse-surface: #f7dcdb;
-    --md-sys-color-inverse-on-surface: #3d2c2c;
-    --md-sys-color-inverse-primary: #b52330;
-    --md-sys-color-surface-tint: #ffb3b0;
-    --md-sys-color-scrim: #000000;
-    --md-sys-color-shadow: #000000;
-  }
-  [data-app="mylittlesteps"] {
-    --md-sys-color-primary: #ffb690;
-    --md-sys-color-on-primary: #552100;
-    --md-sys-color-primary-container: #e56f24;
-    --md-sys-color-on-primary-container: #3b1500;
-    --md-sys-color-secondary: #ffb690;
-    --md-sys-color-on-secondary: #502409;
-    --md-sys-color-secondary-container: #6c3a1d;
-    --md-sys-color-on-secondary-container: #eba580;
-    --md-sys-color-tertiary: #98cbff;
-    --md-sys-color-on-tertiary: #003354;
-    --md-sys-color-tertiary-container: #2197e6;
-    --md-sys-color-on-tertiary-container: #00223a;
-    --md-sys-color-error: #ffb4ab;
-    --md-sys-color-on-error: #690005;
-    --md-sys-color-error-container: #93000a;
-    --md-sys-color-on-error-container: #ffdad6;
-    --md-sys-color-surface: #1b110c;
-    --md-sys-color-surface-dim: #1b110c;
-    --md-sys-color-surface-bright: #443630;
-    --md-sys-color-surface-container-lowest: #160c07;
-    --md-sys-color-surface-container-low: #241914;
-    --md-sys-color-surface-container: #291d17;
-    --md-sys-color-surface-container-high: #342721;
-    --md-sys-color-surface-container-highest: #3f322c;
-    --md-sys-color-on-surface: #f4ded5;
-    --md-sys-color-on-surface-variant: #dec0b3;
-    --md-sys-color-outline: #a68b7f;
-    --md-sys-color-outline-variant: #574238;
-    --md-sys-color-inverse-surface: #f4ded5;
-    --md-sys-color-inverse-on-surface: #3a2e27;
-    --md-sys-color-inverse-primary: #9d4300;
-    --md-sys-color-surface-tint: #ffb690;
-    --md-sys-color-scrim: #000000;
-    --md-sys-color-shadow: #000000;
+    --snapquest-primary: #ffb3b0;
+    --snapquest-on-primary: #680010;
+    --snapquest-primary-container: #ff5a5f;
+    --snapquest-on-primary-container: #61000e;
+    --snapquest-secondary: #ffb3b0;
+    --snapquest-on-secondary: #5d171a;
+    --snapquest-secondary-container: #7b2d2e;
+    --snapquest-on-secondary-container: #ff9996;
+    --snapquest-tertiary: #59ddaa;
+    --snapquest-on-tertiary: #003826;
+    --snapquest-tertiary-container: #00a879;
+    --snapquest-on-tertiary-container: #003423;
+    --snapquest-error: #ffb4ab;
+    --snapquest-on-error: #690005;
+    --snapquest-error-container: #93000a;
+    --snapquest-on-error-container: #ffdad6;
+    --snapquest-surface: #1d100f;
+    --snapquest-surface-dim: #1d100f;
+    --snapquest-surface-bright: #463534;
+    --snapquest-surface-container-lowest: #170b0a;
+    --snapquest-surface-container-low: #261817;
+    --snapquest-surface-container: #2b1c1b;
+    --snapquest-surface-container-high: #362625;
+    --snapquest-surface-container-highest: #413130;
+    --snapquest-on-surface: #f7dcdb;
+    --snapquest-on-surface-variant: #e2bebc;
+    --snapquest-outline: #a98988;
+    --snapquest-outline-variant: #5a403f;
+    --snapquest-inverse-surface: #f7dcdb;
+    --snapquest-inverse-on-surface: #3d2c2c;
+    --snapquest-inverse-primary: #b52330;
+    --snapquest-surface-tint: #ffb3b0;
+    --snapquest-scrim: #000000;
+    --snapquest-shadow: #000000;
+    --mylittlesteps-primary: #ffb690;
+    --mylittlesteps-on-primary: #552100;
+    --mylittlesteps-primary-container: #e56f24;
+    --mylittlesteps-on-primary-container: #3b1500;
+    --mylittlesteps-secondary: #ffb690;
+    --mylittlesteps-on-secondary: #502409;
+    --mylittlesteps-secondary-container: #6c3a1d;
+    --mylittlesteps-on-secondary-container: #eba580;
+    --mylittlesteps-tertiary: #98cbff;
+    --mylittlesteps-on-tertiary: #003354;
+    --mylittlesteps-tertiary-container: #2197e6;
+    --mylittlesteps-on-tertiary-container: #00223a;
+    --mylittlesteps-error: #ffb4ab;
+    --mylittlesteps-on-error: #690005;
+    --mylittlesteps-error-container: #93000a;
+    --mylittlesteps-on-error-container: #ffdad6;
+    --mylittlesteps-surface: #1b110c;
+    --mylittlesteps-surface-dim: #1b110c;
+    --mylittlesteps-surface-bright: #443630;
+    --mylittlesteps-surface-container-lowest: #160c07;
+    --mylittlesteps-surface-container-low: #241914;
+    --mylittlesteps-surface-container: #291d17;
+    --mylittlesteps-surface-container-high: #342721;
+    --mylittlesteps-surface-container-highest: #3f322c;
+    --mylittlesteps-on-surface: #f4ded5;
+    --mylittlesteps-on-surface-variant: #dec0b3;
+    --mylittlesteps-outline: #a68b7f;
+    --mylittlesteps-outline-variant: #574238;
+    --mylittlesteps-inverse-surface: #f4ded5;
+    --mylittlesteps-inverse-on-surface: #3a2e27;
+    --mylittlesteps-inverse-primary: #9d4300;
+    --mylittlesteps-surface-tint: #ffb690;
+    --mylittlesteps-scrim: #000000;
+    --mylittlesteps-shadow: #000000;
   }
 }
+
+:root {
+  --ab-space-margin-compact: 16px;
+  --ab-space-margin-medium: 24px;
+  --ab-space-card-padding: 24px;
+  --ab-space-section: 72px;
+  --ab-rail-collapsed: 96px;
+  --ab-rail-expanded: 256px;
+  --ab-navbar-height: 64px;
+  --md-corner-xs: 4px;
+  --md-corner-s: 8px;
+  --md-corner-m: 12px;
+  --md-corner-l: 16px;
+  --md-corner-l-increased: 20px;
+  --md-corner-xl: 28px;
+  --md-corner-xl-increased: 32px;
+  --md-corner-xxl: 48px;
+  --md-corner-full: 9999px;
+  --md-state-hover: 0.08;
+  --md-state-focus: 0.1;
+  --md-state-pressed: 0.1;
+  --ab-bp-medium: 600px;
+  --ab-bp-expanded: 840px;
+  --ab-bp-large: 1200px;
+  --ab-bp-extra-large: 1600px;
+  --font-sans: "Roboto Flex", Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ALDS 2 components. Loaded after tokens.css (tokens.json owns colours, corners, elevation, state and the font).
+   Each app's pages set data-app on <html>; the blocks below point the md-sys-color roles at that app's scheme. */
+
+[data-app="snapquest"] {
+  --md-sys-color-primary: var(--snapquest-primary);
+  --md-sys-color-on-primary: var(--snapquest-on-primary);
+  --md-sys-color-primary-container: var(--snapquest-primary-container);
+  --md-sys-color-on-primary-container: var(--snapquest-on-primary-container);
+  --md-sys-color-secondary: var(--snapquest-secondary);
+  --md-sys-color-on-secondary: var(--snapquest-on-secondary);
+  --md-sys-color-secondary-container: var(--snapquest-secondary-container);
+  --md-sys-color-on-secondary-container: var(--snapquest-on-secondary-container);
+  --md-sys-color-tertiary: var(--snapquest-tertiary);
+  --md-sys-color-on-tertiary: var(--snapquest-on-tertiary);
+  --md-sys-color-tertiary-container: var(--snapquest-tertiary-container);
+  --md-sys-color-on-tertiary-container: var(--snapquest-on-tertiary-container);
+  --md-sys-color-error: var(--snapquest-error);
+  --md-sys-color-on-error: var(--snapquest-on-error);
+  --md-sys-color-error-container: var(--snapquest-error-container);
+  --md-sys-color-on-error-container: var(--snapquest-on-error-container);
+  --md-sys-color-surface: var(--snapquest-surface);
+  --md-sys-color-surface-dim: var(--snapquest-surface-dim);
+  --md-sys-color-surface-bright: var(--snapquest-surface-bright);
+  --md-sys-color-surface-container-lowest: var(--snapquest-surface-container-lowest);
+  --md-sys-color-surface-container-low: var(--snapquest-surface-container-low);
+  --md-sys-color-surface-container: var(--snapquest-surface-container);
+  --md-sys-color-surface-container-high: var(--snapquest-surface-container-high);
+  --md-sys-color-surface-container-highest: var(--snapquest-surface-container-highest);
+  --md-sys-color-on-surface: var(--snapquest-on-surface);
+  --md-sys-color-on-surface-variant: var(--snapquest-on-surface-variant);
+  --md-sys-color-outline: var(--snapquest-outline);
+  --md-sys-color-outline-variant: var(--snapquest-outline-variant);
+  --md-sys-color-inverse-surface: var(--snapquest-inverse-surface);
+  --md-sys-color-inverse-on-surface: var(--snapquest-inverse-on-surface);
+  --md-sys-color-inverse-primary: var(--snapquest-inverse-primary);
+  --md-sys-color-surface-tint: var(--snapquest-surface-tint);
+  --md-sys-color-scrim: var(--snapquest-scrim);
+  --md-sys-color-shadow: var(--snapquest-shadow);
+}
+
+[data-app="mylittlesteps"] {
+  --md-sys-color-primary: var(--mylittlesteps-primary);
+  --md-sys-color-on-primary: var(--mylittlesteps-on-primary);
+  --md-sys-color-primary-container: var(--mylittlesteps-primary-container);
+  --md-sys-color-on-primary-container: var(--mylittlesteps-on-primary-container);
+  --md-sys-color-secondary: var(--mylittlesteps-secondary);
+  --md-sys-color-on-secondary: var(--mylittlesteps-on-secondary);
+  --md-sys-color-secondary-container: var(--mylittlesteps-secondary-container);
+  --md-sys-color-on-secondary-container: var(--mylittlesteps-on-secondary-container);
+  --md-sys-color-tertiary: var(--mylittlesteps-tertiary);
+  --md-sys-color-on-tertiary: var(--mylittlesteps-on-tertiary);
+  --md-sys-color-tertiary-container: var(--mylittlesteps-tertiary-container);
+  --md-sys-color-on-tertiary-container: var(--mylittlesteps-on-tertiary-container);
+  --md-sys-color-error: var(--mylittlesteps-error);
+  --md-sys-color-on-error: var(--mylittlesteps-on-error);
+  --md-sys-color-error-container: var(--mylittlesteps-error-container);
+  --md-sys-color-on-error-container: var(--mylittlesteps-on-error-container);
+  --md-sys-color-surface: var(--mylittlesteps-surface);
+  --md-sys-color-surface-dim: var(--mylittlesteps-surface-dim);
+  --md-sys-color-surface-bright: var(--mylittlesteps-surface-bright);
+  --md-sys-color-surface-container-lowest: var(--mylittlesteps-surface-container-lowest);
+  --md-sys-color-surface-container-low: var(--mylittlesteps-surface-container-low);
+  --md-sys-color-surface-container: var(--mylittlesteps-surface-container);
+  --md-sys-color-surface-container-high: var(--mylittlesteps-surface-container-high);
+  --md-sys-color-surface-container-highest: var(--mylittlesteps-surface-container-highest);
+  --md-sys-color-on-surface: var(--mylittlesteps-on-surface);
+  --md-sys-color-on-surface-variant: var(--mylittlesteps-on-surface-variant);
+  --md-sys-color-outline: var(--mylittlesteps-outline);
+  --md-sys-color-outline-variant: var(--mylittlesteps-outline-variant);
+  --md-sys-color-inverse-surface: var(--mylittlesteps-inverse-surface);
+  --md-sys-color-inverse-on-surface: var(--mylittlesteps-inverse-on-surface);
+  --md-sys-color-inverse-primary: var(--mylittlesteps-inverse-primary);
+  --md-sys-color-surface-tint: var(--mylittlesteps-surface-tint);
+  --md-sys-color-scrim: var(--mylittlesteps-scrim);
+  --md-sys-color-shadow: var(--mylittlesteps-shadow);
+}
+
 /* ==========================================================================
    ALDS 2 — Apps by Latchmanan Design System, built on Material Design 3
    (M3 Expressive). Values come from Google's MD3 design tokens at
@@ -223,17 +331,9 @@
    each brand seed with material-color-utilities (SchemeFidelity).
    ========================================================================== */
 
-@font-face {
-  font-family: "Roboto Flex";
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url("/assets/fonts/RobotoFlex-latin-wght.woff2") format("woff2");
-}
-
 :root {
   /* md.sys.typescale — Roboto Flex */
-  --md-ref-typeface: "Roboto Flex", Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --md-ref-typeface: var(--font-sans);
   --md-display-large: 400 57px/64px var(--md-ref-typeface);
   --md-display-medium: 400 45px/52px var(--md-ref-typeface);
   --md-display-small: 400 36px/44px var(--md-ref-typeface);
@@ -249,27 +349,6 @@
   --md-label-large: 500 14px/20px var(--md-ref-typeface);
   --md-label-medium: 500 12px/16px var(--md-ref-typeface);
   --md-label-small: 500 11px/16px var(--md-ref-typeface);
-
-  /* md.sys.shape.corner */
-  --md-corner-xs: 4px;
-  --md-corner-s: 8px;
-  --md-corner-m: 12px;
-  --md-corner-l: 16px;
-  --md-corner-l-increased: 20px;
-  --md-corner-xl: 28px;
-  --md-corner-xl-increased: 32px;
-  --md-corner-xxl: 48px;
-  --md-corner-full: 9999px;
-
-  /* md.sys.elevation (shadow colour: md.sys.color.shadow) */
-  --md-elevation-1: 0 1px 2px 0 rgb(0 0 0 / .3), 0 1px 3px 1px rgb(0 0 0 / .15);
-  --md-elevation-2: 0 1px 2px 0 rgb(0 0 0 / .3), 0 2px 6px 2px rgb(0 0 0 / .15);
-  --md-elevation-3: 0 1px 3px 0 rgb(0 0 0 / .3), 0 4px 8px 3px rgb(0 0 0 / .15);
-
-  /* md.sys.state */
-  --md-state-hover: .08;
-  --md-state-focus: .1;
-  --md-state-pressed: .1;
 
   /* md.sys.motion — expressive springs approximated as curves */
   --md-spring-fast-spatial: 350ms cubic-bezier(.42, 1.67, .21, .9);
@@ -628,7 +707,7 @@ main { display: block; }
 .ab-hero__media .ab-phone { width: min(44%, 220px); margin-bottom: -48px; }
 .ab-hero__media .ab-phone + .ab-phone { margin-bottom: -88px; }
 .ab-hero__art { width: min(70%, 280px); border-radius: 22%; margin: 0 auto 48px; box-shadow: var(--md-elevation-3); display: block; }
-@media (max-width: 839px) { .ab-hero__art { width: 160px; margin-bottom: 32px; } }
+@media (max-width: 839px) { .ab-hero__media:has(.ab-hero__art) { display: none; } }
 
 /* Phone & watch screenshots */
 .ab-phone, .ab-watch { flex: none; }
@@ -754,3 +833,4 @@ details ul { padding-left: 40px !important; }
   .ab-nav__item[aria-current] .ab-nav__ind, .ab-tab[aria-current] span::after { outline: 2px solid CanvasText; }
   .ab-btn, .ab-card, .ab-app-card, details { border: 1px solid CanvasText; }
 }
+
