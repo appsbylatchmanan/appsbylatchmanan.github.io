@@ -40,8 +40,8 @@ test('home page lists every app and the About us section', async ({ page }) => {
   }
   await expect(page.getByRole('heading', { name: 'About us' })).toBeVisible();
   // DateKeep is not out yet, so it has no App Store link.
-  const annivo = page.locator('.ab-app-card', { has: page.getByRole('heading', { name: 'DateKeep' }) });
-  await expect(annivo.locator('a[href*="apps.apple.com"]')).toHaveCount(0);
+  const datekeep = page.locator('.ab-app-card', { has: page.getByRole('heading', { name: 'DateKeep' }) });
+  await expect(datekeep.locator('a[href*="apps.apple.com"]')).toHaveCount(0);
 });
 
 test('every app site: tabs work and mark the current page', async ({ page }) => {
