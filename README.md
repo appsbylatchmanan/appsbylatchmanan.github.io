@@ -9,7 +9,7 @@ Live at <https://appsbylatchmanan.github.io/>
 | (root) | Apps by Latchmanan | Home (with About us), Website privacy, Accessibility, Disclaimer, Copyright, Feedback. |
 | `mylittlesteps/` | My Little Steps, a step counter for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
 | `snapquest/` | SnapQuest, team photo challenges and dares for iPhone | Home, Support, Privacy, Community rules, Feedback |
-| `annivodates/` | Annivo Dates, countdowns, anniversaries and days since for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
+| `datekeep/` | DateKeep, countdowns, anniversaries and days since for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
 
 - Plain HTML served by GitHub Pages. No cookies, analytics or outside fonts.
 - Look and rules: ALDS 2, the Apps by Latchmanan Design System, built on Google's Material Design 3 (M3 Expressive) tokens from m3.material.io.

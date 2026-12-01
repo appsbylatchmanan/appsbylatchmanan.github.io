@@ -5,7 +5,7 @@ const { blockGoogle } = require('./helpers');
 const APPS = [
   { name: 'My Little Steps', home: '/mylittlesteps/', tabs: ['Home', 'Support', 'Privacy', 'Accessibility', 'Feedback'] },
   { name: 'SnapQuest', home: '/snapquest/', tabs: ['Home', 'Support', 'Privacy', 'Community rules', 'Feedback'] },
-  { name: 'Annivo Dates', home: '/annivodates/', tabs: ['Home', 'Support', 'Privacy', 'Accessibility', 'Feedback'] },
+  { name: 'DateKeep', home: '/datekeep/', tabs: ['Home', 'Support', 'Privacy', 'Accessibility', 'Feedback'] },
 ];
 
 const isPhone = (testInfo) => testInfo.project.name.startsWith('phone');
@@ -39,8 +39,8 @@ test('home page lists every app and the About us section', async ({ page }) => {
     await expect(card.getByRole('link', { name: `About ${app.name}` })).toHaveAttribute('href', app.home);
   }
   await expect(page.getByRole('heading', { name: 'About us' })).toBeVisible();
-  // Annivo Dates is not out yet, so it has no App Store link.
-  const annivo = page.locator('.ab-app-card', { has: page.getByRole('heading', { name: 'Annivo Dates' }) });
+  // DateKeep is not out yet, so it has no App Store link.
+  const annivo = page.locator('.ab-app-card', { has: page.getByRole('heading', { name: 'DateKeep' }) });
   await expect(annivo.locator('a[href*="apps.apple.com"]')).toHaveCount(0);
 });
 
@@ -65,13 +65,13 @@ test('every app site: tabs work and mark the current page', async ({ page }) => 
 
 test('current tab is scrolled into view on a narrow screen', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 700 });
-  await page.goto('/annivodates/feedback.html');
+  await page.goto('/datekeep/feedback.html');
   const current = page.locator('.ab-tabs [aria-current="page"]');
   await expect(current).toBeInViewport();
 });
 
 test('FAQ answers open and close with mouse and keyboard', async ({ page }) => {
-  for (const url of ['/annivodates/support.html', '/mylittlesteps/support/']) {
+  for (const url of ['/datekeep/support.html', '/mylittlesteps/support/']) {
     await page.goto(url);
     const first = page.locator('details').first();
     await expect(first).not.toHaveAttribute('open', '');
@@ -89,7 +89,7 @@ test('FAQ answers open and close with mouse and keyboard', async ({ page }) => {
 
 test('feedback pages: embedded form and "open in a new window" link', async ({ page }) => {
   await blockGoogle(page);
-  for (const url of ['/feedback/', '/annivodates/feedback.html', '/snapquest/feedback.html', '/mylittlesteps/feedback/']) {
+  for (const url of ['/feedback/', '/datekeep/feedback.html', '/snapquest/feedback.html', '/mylittlesteps/feedback/']) {
     await page.goto(url);
     const frame = page.locator('iframe.ab-form-frame');
     await expect(frame).toHaveAttribute('sandbox', /allow-forms/);
@@ -102,7 +102,7 @@ test('feedback pages: embedded form and "open in a new window" link', async ({ p
 });
 
 test('in-page links work: "See how it works" and help links', async ({ page }) => {
-  await page.goto('/annivodates/');
+  await page.goto('/datekeep/');
   await page.getByRole('link', { name: 'See how it works' }).click();
   await expect(page).toHaveURL(/#how$/);
   await expect(page.getByRole('heading', { name: 'How it works' })).toBeInViewport();
@@ -152,7 +152,7 @@ test('404 page helps people find their way', async ({ page }) => {
 });
 
 test('footer year and scrolled app bar', async ({ page }, testInfo) => {
-  await page.goto('/annivodates/privacy.html');
+  await page.goto('/datekeep/privacy.html');
   await expect(page.locator('.ab-year').first()).toHaveText(/^2026(–\d{4})?$/);
   for (const name of ['Website privacy', 'Accessibility', 'Disclaimer', 'Copyright']) {
     await expect(page.locator('footer').getByRole('link', { name })).toBeVisible();
@@ -168,7 +168,7 @@ test('footer year and scrolled app bar', async ({ page }, testInfo) => {
 });
 
 test('follows the device light or dark setting', async ({ page }, testInfo) => {
-  await page.goto('/annivodates/');
+  await page.goto('/datekeep/');
   const bg = await page.evaluate(() => {
     const probe = document.createElement('div');
     probe.style.background = 'var(--md-sys-color-surface)';
@@ -192,7 +192,7 @@ test('respects Reduce Motion', async ({ browser }) => {
 });
 
 test('text can be zoomed to 200% without losing content', async ({ page }) => {
-  await page.goto('/annivodates/');
+  await page.goto('/datekeep/');
   await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });
@@ -202,7 +202,7 @@ test('pages are light (good for battery and slow connections)', async ({ page })
   page.on('response', async (r) => {
     try { sizes.push((await r.body()).length); } catch { /* redirects have no body */ }
   });
-  await page.goto('/annivodates/');
+  await page.goto('/datekeep/');
   await page.waitForLoadState('networkidle');
   const total = sizes.reduce((a, b) => a + b, 0);
   expect(total, `${Math.round(total / 1024)} KB`).toBeLessThan(400 * 1024);

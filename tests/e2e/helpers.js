@@ -4,7 +4,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..');
 const SITE = 'https://appsbylatchmanan.github.io';
 
-/** Every page listed in sitemap.xml, as a local path ("/annivodates/"). */
+/** Every page listed in sitemap.xml, as a local path ("/datekeep/"). */
 function sitemapPaths() {
   const xml = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, ''));

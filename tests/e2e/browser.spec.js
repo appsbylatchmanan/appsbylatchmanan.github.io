@@ -39,7 +39,7 @@ for (const url of pages) {
 }
 
 test('skip link moves focus to the content', async ({ page }) => {
-  await page.goto('/annivodates/support.html');
+  await page.goto('/datekeep/support.html');
   await page.keyboard.press('Tab');
   const skip = page.locator('.ab-skip');
   await expect(skip).toBeFocused();
@@ -63,7 +63,7 @@ test('keyboard focus is always visible', async ({ page }) => {
 });
 
 test('tap targets are at least 24 px', async ({ page }) => {
-  for (const url of ['/', '/annivodates/', '/snapquest/support.html', '/mylittlesteps/']) {
+  for (const url of ['/', '/datekeep/', '/snapquest/support.html', '/mylittlesteps/']) {
     await page.goto(url);
     const small = await page.evaluate(() => [...document.querySelectorAll('a, button, summary')]
       .filter((e) => e.offsetParent !== null && !e.closest('p, li, td'))
