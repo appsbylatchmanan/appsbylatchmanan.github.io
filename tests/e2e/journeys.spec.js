@@ -39,9 +39,20 @@ test('home page lists every app and the About us section', async ({ page }) => {
     await expect(card.getByRole('link', { name: `About ${app.name}` })).toHaveAttribute('href', app.home);
   }
   await expect(page.getByRole('heading', { name: 'About us' })).toBeVisible();
-  // DateKeep is not out yet, so it has no App Store link.
+  // DateKeep is on the App Store (3 Dec 2026): no "Coming soon" on its card.
+  // Home cards never carry App Store links; the app's own pages do.
   const datekeep = page.locator('.ab-app-card', { has: page.getByRole('heading', { name: 'DateKeep' }) });
+  await expect(datekeep.locator('.ab-app-card__status')).toHaveCount(0);
   await expect(datekeep.locator('a[href*="apps.apple.com"]')).toHaveCount(0);
+});
+
+test('DateKeep links to its App Store page', async ({ page }) => {
+  await page.goto('/datekeep/');
+  await expect(page.locator('.ab-hero__soon')).toHaveCount(0);
+  const store = page.getByRole('link', { name: 'Download on the App Store' });
+  await expect(store).toHaveAttribute('href', 'https://apps.apple.com/app/id6841525516');
+  await expect(page.getByRole('link', { name: 'Get DateKeep' })).toHaveAttribute('href', 'https://apps.apple.com/app/id6841525516');
+  await expect(page.locator('meta[name="apple-itunes-app"]')).toHaveAttribute('content', 'app-id=6841525516');
 });
 
 test('every app site: tabs work and mark the current page', async ({ page }) => {
