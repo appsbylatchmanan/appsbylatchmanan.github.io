@@ -11,7 +11,7 @@ Live at <https://appsbylatchmanan.github.io/>
 | `snapquest/` | SnapQuest, team photo challenges and dares for iPhone | Home, Support, Privacy, Community rules, Feedback |
 | `datekeep/` | DateKeep, countdowns, anniversaries and days since for iPhone and Apple Watch | Home, Support, Privacy, Accessibility, Feedback |
 
-- Plain HTML served by GitHub Pages. No cookies, analytics or outside fonts.
+- Plain HTML served by GitHub Pages. No outside fonts. Google Tag Manager (GTM-KXF9L2VF, for Google Analytics) loads only after a visitor presses Accept in the cookie choice (`assets/consent.js`); Decline loads nothing from Google.
 - Look and rules: ALDS 2, the Apps by Latchmanan Design System, built on Google's Material Design 3 (M3 Expressive) tokens from m3.material.io.
 - Layout follows MD3 breakpoints: navigation bar on phones (under 600px), navigation rail on tablets (600–1199px), expanded navigation rail on desktops (1200px and up).
 - Fonts and icons are self-hosted: Roboto Flex (SIL Open Font License, `assets/fonts/RobotoFlex-OFL.txt`) and Material Symbols Rounded (Apache 2.0), inlined as SVG.
@@ -21,7 +21,7 @@ Live at <https://appsbylatchmanan.github.io/>
 ## Security, privacy and battery
 
 - Every page carries a Content Security Policy (`<meta http-equiv="Content-Security-Policy">`): only this site's own scripts, styles, fonts and images load; the only allowed frame is the Google Form on the feedback pages. No inline scripts or `style=""` attributes are allowed.
-- `assets/site.js` is the only script: footer year, the app bar tint (an IntersectionObserver, so nothing runs while scrolling) and keeping the current app tab in view. No timers, no network requests, no cookies, no analytics.
+- `assets/site.js` is the only script: footer year, the app bar tint (an IntersectionObserver, so nothing runs while scrolling) and keeping the current app tab in view. No timers, no network requests, no cookies, no analytics. `assets/consent.js` is the only other script: the cookie choice and Google Tag Manager.
 - Embedded Google Forms are sandboxed. Links that open a new window use `rel="noopener"`. Referrer policy: `strict-origin-when-cross-origin`.
 
 ## Tests
