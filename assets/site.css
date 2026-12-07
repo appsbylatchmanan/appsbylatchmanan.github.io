@@ -944,18 +944,21 @@ details ul { padding-left: 40px !important; }
 .ab-space-top { margin-top: 24px; }
 
 /* ---------- Cookie choice (ConsentBanner) — Google Analytics loads only after Accept ----------
-   An MD3 elevated card fixed above the navigation bar (phones) or bottom-left of the content (wider). */
+   A calm card like a printed notice: bottom-left on wider screens, above the navigation bar on phones.
+   Accept and Decline are the same size and style (equal choice). */
 .ab-consent {
   position: fixed; z-index: 30; left: 12px; right: 12px; bottom: calc(var(--ab-bar) + env(safe-area-inset-bottom) + 12px);
-  max-width: 560px; padding: 20px; border-radius: var(--md-corner-xl);
-  background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface);
-  box-shadow: var(--md-elevation-3);
+  max-height: calc(100dvh - var(--ab-bar) - 88px); overflow-y: auto;
+  padding: 20px; border-radius: var(--md-corner-l);
+  background: var(--md-sys-color-surface-container-lowest); color: var(--md-sys-color-on-surface);
+  box-shadow: 0 0 0 1px var(--md-sys-color-outline-variant), var(--md-elevation-3);
 }
-@media (min-width: 600px) { .ab-consent { left: calc(var(--ab-rail) + 24px); right: auto; bottom: 24px; } }
-.ab-consent h2 { font: var(--md-title-large); margin: 0 0 6px; }
+@media (min-width: 600px) { .ab-consent { left: calc(var(--ab-rail) + 16px); right: auto; bottom: 16px; width: 340px; padding: 24px; } }
+.ab-consent h2 { font: var(--md-title-large); font-weight: 700; margin: 0 0 10px; }
 .ab-consent p { font: var(--md-body-medium); letter-spacing: .25px; color: var(--md-sys-color-on-surface-variant); margin: 0; }
-.ab-consent__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
-.ab-consent__actions .ab-btn { min-width: 112px; }
+.ab-consent__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+@media (min-width: 600px) { .ab-consent__actions { grid-template-columns: 1fr; margin-top: 20px; } }
+.ab-consent__actions .ab-btn { width: 100%; }
 .ab-consent[hidden] { display: none; }
 .ab-consent-status { font: var(--md-body-medium); color: var(--md-sys-color-on-surface-variant); }
 

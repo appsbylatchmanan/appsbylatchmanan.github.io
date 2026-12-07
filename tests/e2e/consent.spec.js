@@ -16,8 +16,11 @@ async function watchGoogle(page) {
 test('first visit asks, and nothing loads from Google before a choice', async ({ page }) => {
   const hits = await watchGoogle(page);
   await page.goto('/');
-  const box = page.getByRole('region', { name: 'Can we count your visit?' });
+  const box = page.getByRole('region', { name: 'Your privacy choices' });
   await expect(box).toBeVisible();
+  // Accept and Decline are an equal choice: same size and colour.
+  const look = (name) => box.getByRole('button', { name }).evaluate((b) => { const s = getComputedStyle(b); const r = b.getBoundingClientRect(); return [s.backgroundColor, s.color, Math.round(r.width), Math.round(r.height)].join(); });
+  expect(await look('Accept')).toBe(await look('Decline'));
   await page.waitForLoadState('networkidle');
   expect(hits).toEqual([]);
   expect(await page.evaluate(() => document.cookie)).toBe('');
