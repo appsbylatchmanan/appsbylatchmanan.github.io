@@ -944,7 +944,7 @@ details ul { padding-left: 40px !important; }
 .ab-space-top { margin-top: 24px; }
 
 /* ---------- Cookie choice (ConsentBanner) — Google Analytics loads only after Accept ----------
-   A calm card like a printed notice: bottom-left on wider screens, above the navigation bar on phones.
+   A calm card like a printed notice: flush to the window's bottom-left corner on wider screens (over the rail, like Medium), above the navigation bar on phones.
    Accept and Decline are the same size and style (equal choice). */
 .ab-consent {
   position: fixed; z-index: 30; left: 12px; right: 12px; bottom: calc(var(--ab-bar) + env(safe-area-inset-bottom) + 12px);
@@ -953,7 +953,7 @@ details ul { padding-left: 40px !important; }
   background: var(--md-sys-color-surface-container-lowest); color: var(--md-sys-color-on-surface);
   box-shadow: 0 0 0 1px var(--md-sys-color-outline-variant), var(--md-elevation-3);
 }
-@media (min-width: 600px) { .ab-consent { left: calc(var(--ab-rail) + 16px); right: auto; bottom: 16px; width: 340px; padding: 24px; } }
+@media (min-width: 600px) { .ab-consent { left: 0; right: auto; bottom: 0; width: 340px; padding: 24px; border-radius: 0 var(--md-corner-l) 0 0; box-shadow: 0 0 0 1px var(--md-sys-color-outline-variant), var(--md-elevation-3); } }
 .ab-consent h2 { font: var(--md-title-large); font-weight: 700; margin: 0 0 10px; }
 .ab-consent p { font: var(--md-body-medium); letter-spacing: .25px; color: var(--md-sys-color-on-surface-variant); margin: 0; }
 .ab-consent__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
